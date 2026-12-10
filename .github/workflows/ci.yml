@@ -95,7 +95,7 @@ jobs:
         with:
           tool: typos@1.47.2
       - name: Set up uv
-        uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           # The runners already share UV_CACHE_DIR; the action's own cache save
           # hung the post step on the fleet.
@@ -103,7 +103,7 @@ jobs:
           enable-cache: false
       # `dev.init` probes node and npm before any phase, so they must be on
       # PATH even though this lane installs only Python and the pinned tools.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "22"
           cache: ''
